@@ -25,7 +25,7 @@
             rows: ['projects', 'me', 'skills', 'sites', 'services', 'how', 'plans', 'kids'],
             hero: {
                 label: 'Now Streaming',
-                title: 'Wangari: Developer & Security',
+                title: 'Wangary: Developer & Security',
                 meta: ['TV-14', 'Full-Stack', 'Cybersecurity', 'Freelance'],
                 desc: 'I build client websites, multiplayer games, security labs and tools, then write up how each one works. React, Node.js, Three.js, Kali Linux and a lot of debugging.',
                 type: 'W',
