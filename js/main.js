@@ -60,7 +60,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // 🌟 NANO IDEA 1: CURSOR PARTICLE TRAIL
     // Glowing orbs bloom behind your cursor
     // ===================================
-    const trailColors = ['#6366f1', '#a855f7', '#ec4899', '#38bdf8', '#34d399'];
+    const trailColors = ['#1ce783', '#17c06d', '#17c06d', '#38bdf8', '#34d399'];
     let lastTrailTime = 0;
 
     document.addEventListener('mousemove', (e) => {
@@ -457,7 +457,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         if (input && label) {
             input.addEventListener('focus', () => {
-                label.style.color = '#6366f1';
+                label.style.color = '#1ce783';
                 label.style.transform = 'translateY(-3px)';
             });
             input.addEventListener('blur', () => {
@@ -708,7 +708,7 @@ dynamicStyles.textContent = `
         transform: translate(-50%, -50%) scale(0);
         width: 20px;
         height: 20px;
-        border: 2px solid rgba(99, 102, 241, 0.6);
+        border: 2px solid rgba(28, 231, 131, 0.6);
         animation: shockwave 0.8s ease-out forwards;
     }
     @keyframes shockwave {

@@ -16,10 +16,10 @@
     --text-secondary: #a1a1aa;
     --text-muted: #71717a;
 
-    --accent-primary: #6366f1;
-    --accent-secondary: #a855f7;
-    --accent-gradient: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
-    --accent-gradient-subtle: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(168, 85, 247, 0.1) 100%);
+    --accent-primary: #1ce783;
+    --accent-secondary: #17c06d;
+    --accent-gradient: linear-gradient(135deg, #1ce783 0%, #17c06d 50%, #17c06d 100%);
+    --accent-gradient-subtle: linear-gradient(135deg, rgba(28, 231, 131, 0.1) 0%, rgba(28, 231, 131, 0.1) 100%);
 
     --border-color: rgba(255, 255, 255, 0.08);
     --border-color-hover: rgba(255, 255, 255, 0.15);
@@ -47,8 +47,8 @@
     --transition-bounce: 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
 
     /* Effects */
-    --glow-primary: 0 0 60px rgba(99, 102, 241, 0.3);
-    --glow-secondary: 0 0 80px rgba(168, 85, 247, 0.2);
+    --glow-primary: 0 0 60px rgba(28, 231, 131, 0.3);
+    --glow-secondary: 0 0 80px rgba(28, 231, 131, 0.2);
 }
 
 /* Reset & Base */
@@ -148,7 +148,7 @@ img {
     width: 60px;
     height: 60px;
     border-color: var(--accent-primary);
-    background: rgba(99, 102, 241, 0.1);
+    background: rgba(28, 231, 131, 0.1);
 }
 
 /* ==========================================
@@ -184,7 +184,7 @@ img {
 .orb-1 {
     width: 600px;
     height: 600px;
-    background: rgba(99, 102, 241, 0.15);
+    background: rgba(28, 231, 131, 0.15);
     top: -200px;
     right: -200px;
     animation-delay: 0s;
@@ -193,7 +193,7 @@ img {
 .orb-2 {
     width: 500px;
     height: 500px;
-    background: rgba(168, 85, 247, 0.12);
+    background: rgba(28, 231, 131, 0.12);
     bottom: -150px;
     left: -150px;
     animation-delay: -7s;
@@ -500,7 +500,7 @@ img {
 
 .btn-ghost:hover {
     border-color: var(--accent-primary);
-    background: rgba(99, 102, 241, 0.1);
+    background: rgba(28, 231, 131, 0.1);
     transform: translateY(-3px);
 }
 
@@ -2231,18 +2231,18 @@ img {
 html {
     scroll-behavior: smooth;
     scrollbar-width: thin;
-    scrollbar-color: #a855f7 #0a0a0b;
+    scrollbar-color: #17c06d #0a0a0b;
 }
 html::-webkit-scrollbar { width: 6px; }
 html::-webkit-scrollbar-track { background: #0a0a0b; }
 html::-webkit-scrollbar-thumb {
-    background: linear-gradient(180deg, #6366f1, #a855f7, #ec4899);
+    background: linear-gradient(180deg, #1ce783, #17c06d, #17c06d);
     border-radius: 3px;
 }
 
 /* ---- Gradient text shimmer on hero ---- */
 .gradient-text {
-    background: linear-gradient(135deg, #6366f1 0%, #a855f7 40%, #ec4899 70%, #6366f1 100%);
+    background: linear-gradient(135deg, #1ce783 0%, #17c06d 40%, #17c06d 70%, #1ce783 100%);
     background-size: 200% auto;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -2259,8 +2259,8 @@ html::-webkit-scrollbar-thumb {
     animation: badgePulse 2s ease-in-out infinite;
 }
 @keyframes badgePulse {
-    0%, 100% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.7); }
-    50%       { box-shadow: 0 0 0 8px rgba(99, 102, 241, 0); }
+    0%, 100% { box-shadow: 0 0 0 0 rgba(28, 231, 131, 0.7); }
+    50%       { box-shadow: 0 0 0 8px rgba(28, 231, 131, 0); }
 }
 
 /* ---- Floating elements enhanced ---- */
@@ -2345,13 +2345,13 @@ html::-webkit-scrollbar-thumb {
 }
 .title-wipe-reveal.wipe-visible .section-title,
 .section-title.wipe-visible {
-    text-shadow: 0 0 40px rgba(99, 102, 241, 0.3);
+    text-shadow: 0 0 40px rgba(28, 231, 131, 0.3);
 }
 
 /* ---- Process step connector line animate ---- */
 .timeline-progress {
-    background: linear-gradient(180deg, #6366f1, #a855f7, #ec4899);
-    box-shadow: 0 0 12px rgba(99, 102, 241, 0.5);
+    background: linear-gradient(180deg, #1ce783, #17c06d, #17c06d);
+    box-shadow: 0 0 12px rgba(28, 231, 131, 0.5);
     transition: height 0.1s linear;
 }
 
@@ -2366,7 +2366,7 @@ html::-webkit-scrollbar-thumb {
     left: 0;
     width: 0;
     height: 1px;
-    background: linear-gradient(90deg, #6366f1, #a855f7);
+    background: linear-gradient(90deg, #1ce783, #17c06d);
     transition: width 0.3s ease;
 }
 .nav-link:hover span[data-text]::after { width: 100%; }
@@ -2394,10 +2394,10 @@ html::-webkit-scrollbar-thumb {
     top: 0;
     left: 0;
     height: 3px;
-    background: linear-gradient(90deg, #6366f1, #a855f7, #ec4899);
+    background: linear-gradient(90deg, #1ce783, #17c06d, #17c06d);
     z-index: 9999;
     transform-origin: left;
-    box-shadow: 0 0 10px rgba(99, 102, 241, 0.5);
+    box-shadow: 0 0 10px rgba(28, 231, 131, 0.5);
     transition: width 0.1s linear;
 }
 
@@ -2426,3 +2426,45 @@ body::after {
     90% { background-position: -10% 10%; }
     100%{ background-position: 0 0; }
 }
+
+/* ==========================================
+   CALM THEME (matches the browse homepage)
+   One flat accent, no glow, no ambient effects.
+   ========================================== */
+:root {
+    --bg-primary: #0b0c0f;
+    --bg-secondary: #111317;
+    --bg-tertiary: #16181d;
+    --bg-card: #16181d;
+    --bg-card-hover: #1f2229;
+    --text-secondary: #a9adb7;
+    --text-muted: #6f7380;
+    --accent-primary: #1ce783;
+    --accent-secondary: #1ce783;
+    --accent-gradient: linear-gradient(#1ce783, #1ce783);
+    --accent-gradient-subtle: linear-gradient(rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.03));
+    --font-display: 'Figtree', system-ui, sans-serif;
+    --font-body: 'Figtree', system-ui, sans-serif;
+    --glow-primary: none;
+    --glow-secondary: none;
+}
+.gradient-orbs, .bg-grid, .cursor-dot, .cursor-outline, .scroll-progress-bar { display: none !important; }
+body, a, button { cursor: auto; }
+a, button { cursor: pointer; }
+.btn-primary { color: #04170d; }
+*, *::before, *::after { text-shadow: none !important; }
+
+/* Wordmark logo on inner pages */
+.nav-logo .logo-wrapper, .footer-logo .logo-icon, .logo-accent { display: none; }
+.nav-logo .logo-text, .footer-logo span {
+    color: #1ce783;
+    text-transform: lowercase;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    font-size: 1.75rem;
+}
+
+/* About portrait placeholder: quiet surface, green initial */
+.about-image .image-wrapper { background: #16181d !important; border: 1px solid rgba(255, 255, 255, 0.1); }
+.about-image .profile-placeholder { color: #1ce783 !important; -webkit-text-fill-color: #1ce783 !important; opacity: 1 !important; }
+.about-image .image-decoration { border-color: rgba(255, 255, 255, 0.1) !important; }
